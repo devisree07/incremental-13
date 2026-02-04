@@ -78,18 +78,18 @@ public class TeamServiceImplJpa implements TeamService {
 
     @Override
     public void deleteTeam(int teamId) throws SQLException {
-        if (ticketBookingRepository != null) {
-            ticketBookingRepository.deleteByTeamId(teamId);
-        }
-        if (matchRepository != null) {
-            matchRepository.deleteByTeamId(teamId);
-        }
-        if (cricketerRepository != null) {
-            cricketerRepository.deleteByTeamId(teamId);
-        }
-        if (voteRepository != null) {
-            voteRepository.deleteByTeamId(teamId);
-        }
+        // if (ticketBookingRepository != null) {
+        //     ticketBookingRepository.deleteByTeamId(teamId);
+        // }
+        // if (matchRepository != null) {
+        //     matchRepository.deleteByTeamId(teamId);
+        // }
+        // if (cricketerRepository != null) {
+        //     cricketerRepository.deleteByTeamId(teamId);
+        // }
+        // if (voteRepository != null) {
+        //     voteRepository.deleteByTeamId(teamId);
+        // }
         teamRepository.deleteById(teamId);
     }
 }
